@@ -1,0 +1,38 @@
+<div class="home-container">
+    <div class="welcome-box">
+        <h2>Welcome to Authentication Demo</h2>
+        
+        {{#if user}}
+            <div class="alert alert-success">
+                You are logged in as <strong>{{user.fullName}}</strong>
+            </div>
+            <p>Visit your <a href="/profile" class="link">profile page</a> to see your details.</p>
+        {{else}}
+            <div class="alert alert-info">
+                You are not logged in. <a href="/login" class="link">Click here to login</a>
+            </div>
+        {{/if}}
+
+        <div class="info-section">
+            <h3>About This Application</h3>
+            <p>This is a demonstration of:</p>
+            <ul>
+                <li>Express.js authentication flow</li>
+                <li>Session management with express-session</li>
+                <li>Signed cookies for persistent theme storage</li>
+                <li>Handlebars templating engine</li>
+            </ul>
+        </div>
+
+        <div class="features-section">
+            <h3>Features Implemented</h3>
+            <ul>
+                <li>✅ User login/logout functionality</li>
+                <li>✅ Protected profile route with authentication middleware</li>
+                <li>✅ Dark/Light theme toggle with signed cookies</li>
+                <li>✅ Session persistence</li>
+                <li>✅ Secure cookie handling</li>
+            </ul>
+        </div>
+    </div>
+</div>

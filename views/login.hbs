@@ -1,0 +1,45 @@
+<div class="login-container">
+    <div class="login-box">
+        <h2>Login</h2>
+        
+        {{#if error}}
+            <div class="alert alert-error">
+                {{error}}
+            </div>
+        {{/if}}
+
+        <form method="POST" action="/login">
+            <div class="form-group">
+                <label for="username">Username:</label>
+                <input 
+                    type="text" 
+                    id="username" 
+                    name="username" 
+                    placeholder="Enter your username"
+                    required
+                />
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input 
+                    type="password" 
+                    id="password" 
+                    name="password" 
+                    placeholder="Enter your password"
+                    required
+                />
+            </div>
+
+            <button type="submit" class="btn btn-primary">Login</button>
+        </form>
+
+        <div class="login-info">
+            <p><strong>Demo Credentials:</strong></p>
+            <ul>
+                <li>Username: <code>admin</code> | Password: <code>password123</code></li>
+                <li>Username: <code>student_dev</code> | Password: <code>dev_password</code></li>
+            </ul>
+        </div>
+    </div>
+</div>

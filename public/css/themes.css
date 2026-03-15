@@ -1,0 +1,183 @@
+/* Light Theme (Default) */
+body.theme-light {
+    background-color: #ffffff;
+    color: #333333;
+}
+
+body.theme-light .navbar {
+    background-color: #fafafa;
+    color: #333333;
+    border-bottom-color: #e0e0e0;
+}
+
+body.theme-light .nav-link {
+    color: #333333;
+}
+
+body.theme-light .nav-link:hover {
+    text-decoration: underline;
+}
+
+body.theme-light .nav-link.logout:hover {
+    color: #d32f2f;
+}
+
+body.theme-light .nav-link.theme-toggle:hover {
+    color: #f57c00;
+}
+
+body.theme-light .welcome {
+    color: #333333;
+}
+
+body.theme-light .login-box,
+body.theme-light .profile-card,
+body.theme-light .welcome-box,
+body.theme-light .error-box {
+    color: #333333;
+}
+
+body.theme-light .form-group input {
+    background-color: #ffffff;
+    color: #333333;
+    border-color: #cccccc;
+}
+
+body.theme-light .form-group input:focus {
+    border-color: #999999;
+}
+
+body.theme-light .alert-error {
+    color: #d32f2f;
+}
+
+body.theme-light .alert-success {
+    color: #388e3c;
+}
+
+body.theme-light .alert-info {
+    color: #0288d1;
+}
+
+body.theme-light .info-row {
+    border-bottom-color: #e0e0e0;
+}
+
+body.theme-light .login-info,
+body.theme-light .info-section,
+body.theme-light .features-section {
+    background-color: #f5f5f5;
+    color: #333333;
+}
+
+body.theme-light footer {
+    border-top-color: #e0e0e0;
+    color: #666666;
+}
+
+body.theme-light .link {
+    color: #0066cc;
+}
+
+body.theme-light .link:hover {
+    text-decoration: underline;
+}
+
+/* Dark Theme */
+body.theme-dark {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+}
+
+body.theme-dark .navbar {
+    background-color: #252525;
+    color: #e0e0e0;
+    border-bottom-color: #404040;
+}
+
+body.theme-dark .nav-link {
+    color: #e0e0e0;
+}
+
+body.theme-dark .nav-link:hover {
+    text-decoration: underline;
+}
+
+body.theme-dark .nav-link.logout:hover {
+    color: #ff9999;
+}
+
+body.theme-dark .nav-link.theme-toggle:hover {
+    color: #ffcc99;
+}
+
+body.theme-dark .welcome {
+    color: #e0e0e0;
+}
+
+body.theme-dark .login-box,
+body.theme-dark .profile-card,
+body.theme-dark .welcome-box,
+body.theme-dark .error-box {
+    color: #e0e0e0;
+}
+
+body.theme-dark .form-group input {
+    background-color: #2a2a2a;
+    color: #e0e0e0;
+    border-color: #404040;
+}
+
+body.theme-dark .form-group input:focus {
+    border-color: #666666;
+}
+
+body.theme-dark .form-group input::placeholder {
+    color: #888888;
+}
+
+body.theme-dark .alert-error {
+    color: #ff9999;
+}
+
+body.theme-dark .alert-success {
+    color: #99ff99;
+}
+
+body.theme-dark .alert-info {
+    color: #99ccff;
+}
+
+body.theme-dark .info-row {
+    border-bottom-color: #333333;
+}
+
+body.theme-dark .login-info,
+body.theme-dark .info-section,
+body.theme-dark .features-section {
+    background-color: #252525;
+    color: #e0e0e0;
+}
+
+body.theme-dark .login-info code {
+    background-color: #2a2a2a;
+    color: #b0b0b0;
+}
+
+body.theme-dark footer {
+    border-top-color: #404040;
+    color: #888888;
+}
+
+body.theme-dark .link {
+    color: #66ccff;
+}
+
+body.theme-dark .link:hover {
+    text-decoration: underline;
+}
+
+/* Smooth Transition for Theme Changes */
+body {
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
